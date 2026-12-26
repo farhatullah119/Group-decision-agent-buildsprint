@@ -1,0 +1,6 @@
+{
+  "name": "Group Decision Agent",
+  "description": "Decide Together. Save Together. A tool-using group dining decision agent for BuildSprint 2026 with fictional Peshawar merchant offers, bilingual English/Urdu RTL support, strict code-calculated savings, and live replanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
