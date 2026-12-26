@@ -126,3 +126,8 @@ The container listens on `$PORT` (default `8080`), authenticates to Vertex AI vi
 | `GET` | `/api/catalog` | Returns mock Peshawar merchants, offers, and default member profiles |
 | `POST` | `/api/agent/run` | Runs Vertex AI Gemini tool-calling evaluation for a group and optional custom goal |
 | `POST` | `/api/agent/replan` | Runs adaptive Vertex AI replanning (expired winner + Usman joining with PKR 1,000) |
+
+
+## Live Demo
+
+https://group-decision-agent-228298442652.us-central1.run.app
